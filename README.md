@@ -1,5 +1,7 @@
 # Lab N18 · App thị giác của riêng bạn
 
+**Bài nộp TrayCheck.** App đếm linh kiện trên khay 3×3 và báo cần thêm, bớt hay đã đủ. Mô hình đếm đúng 71/72 khay trên tập test mô phỏng. Xem [báo cáo và lệnh chạy lại](REPORT.md), [demo 30 giây](docs/demo/traycheck.gif) và [bộ dữ liệu](dataset/README.md).
+
 **K5 · L3 · Track 4 · Day 18.** Làm cá nhân hoặc theo nhóm. Thời lượng trên lớp là 2 giờ.
 
 Tự chuẩn bị một bộ dữ liệu, train hoặc fine-tune mô hình trên bộ đó, rồi làm app dùng mô hình để đếm, cảnh báo hoặc hỗ trợ một quyết định. Xem [checkpoint](CHECKPOINTS.md), [quy định](RULES.md), [cách nộp](SUBMISSION.md) và [rubric](RUBRIC.md).

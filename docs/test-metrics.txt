@@ -1,0 +1,10 @@
+checkpoint_sha256=f974a51ab7239978266f3176e472c21a82cbc9bc11bef550d4d02cc92faa1d6e
+epoch=100 threshold=0.15
+trays=72 slots=648
+exact_count_accuracy=0.986111 (71/72)
+exact_slot_map_accuracy=0.986111 (71/72)
+count_mae=0.013889
+slot_accuracy=0.998457
+slot_precision=1.000000
+slot_recall=0.996528
+tp=287 tn=360 fp=0 fn=1
